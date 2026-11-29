@@ -6,25 +6,26 @@ An interactive **Power BI Business Intelligence Dashboard** built to analyze rid
 
 # 📸 Dashboard Preview
 
-> *(Add screenshots of your dashboard here)*
-
 ## 🏠 Home
-![Home](screenshots/Homepage.png)
+![Home](Screenshots/Homepage.jpg)
 
 ## 📊 Overall Performance
-![Overall](screenshots/Overall.png)
+![Overall](Screenshots/Overall.jpg)
 
 ## 💰 Revenue Analysis
-![Revenue](screenshots/Revenue.png)
+![Revenue](Screenshots/Revenue.jpg)
+
+## 🚗 Vehicle Performance
+![Vehicle Performance](Screenshots/VehicleType.jpg)
 
 ## ❌ Cancellation Analysis
-![Cancellation](screenshots/Cancellation.png)
+![Cancellation](Screenshots/Cancellation.jpg)
 
 ## ⭐ Customer Ratings
-![Ratings](screenshots/Ratings.png)
+![Ratings](Screenshots/Ratings.jpg)
 
 ## 📈 Executive Summary
-![Summary](screenshots/Summary.png)
+![Summary](Screenshots/Summary.jpg)
 
 ---
 
@@ -205,21 +206,21 @@ Some business insights obtained from the dashboard include:
 ```
 Ride-Company-Analytics-Dashboard
 │
-├── Ride-Company-Analytics.pbix
-├── README.md
+├── Riding_Dashboard.pbix
+├── Readme.md
 ├── .gitignore
 │
-├── dataset
-│   └── ride_company_dataset.xlsx
+├── Dataset
+│   └── rideBookings.csv
 │
-└── screenshots
-    ├── homepage.png
-    ├── overall.png
-    ├── revenue.png
-    ├── vehicle.png
-    ├── cancellation.png
-    ├── ratings.png
-    └── summary.png
+└── Screenshots
+    ├── Cancellation.jpg
+    ├── Homepage.jpg
+    ├── Overall.jpg
+    ├── Ratings.jpg
+    ├── Revenue.jpg
+    ├── Summary.jpg
+    └── VehicleType.jpg
 ```
 
 ---
